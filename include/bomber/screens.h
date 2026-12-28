@@ -96,8 +96,8 @@ inline void drawExploded(M5Canvas& c, const Game& g, uint32_t now) {
   fillBurst(c, CY, r * 0.8f, 0.2f, TFT_ORANGE);
   fillBurst(c, CY, r * 0.58f, 0.1f, TFT_YELLOW);
   if (elapsed < 400) return;
-  c.setFont(&fonts::lgfxJapanGothicP_32);
-  c.setTextSize(1);
+  c.setFont(&fonts::efontJA_16_b);
+  c.setTextSize(2);
   c.setTextDatum(middle_center);
   c.setTextColor(TFT_RED);
   c.drawString("ドカン!", CX, CY);
